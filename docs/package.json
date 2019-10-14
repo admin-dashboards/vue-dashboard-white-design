@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "vuepress dev",
+    "dev": "node init && vuepress dev",
     "deploy": "npm run build && gh-pages -d .vuepress/dist",
-    "build": "vuepress build",
+    "build": "node init && vuepress build",
     "copy:docs": "ncp .vuepress/dist ../dist/documentation",
-    "build:docs": "vuepress build && npm run copy:docs"
+    "build:docs": "node init && vuepress build && npm run copy:docs"
   },
   "devDependencies": {
     "cheerio": "^1.0.0-rc.2",
